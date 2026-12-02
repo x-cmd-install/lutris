@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 137761984,
       "digest": "sha256:8c13069836dbffa4fc2b474f46dcfe9fc7d8279dbd6cbaf0e5c20854dba96128",
-      "download_count": 1650,
+      "download_count": 1931,
       "created_at": "2026-11-26T01:47:40Z",
       "updated_at": "2026-11-26T01:47:46Z",
       "browser_download_url": "https://github.com/lutris/lutris/releases/download/v0.5.23/Lutris-0.5.23-x86_64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2495944,
       "digest": "sha256:6459e8a208053e5f9e5db24939e668356933b116e71ac37c22d3d773b00c5f13",
-      "download_count": 3432,
+      "download_count": 4005,
       "created_at": "2026-11-26T01:47:22Z",
       "updated_at": "2026-11-26T01:47:24Z",
       "browser_download_url": "https://github.com/lutris/lutris/releases/download/v0.5.23/lutris_0.5.23_all.deb"
