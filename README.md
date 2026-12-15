@@ -14,11 +14,11 @@ x install lutris
 
 ## Code insight
 
-Total: **78,360** lines of code across **465** files in the top 5 languages.
+Total: **78,482** lines of code across **466** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 68,883 | 2,727 | 13,419 | 414 |
+| Python | 69,005 | 2,734 | 13,444 | 415 |
 | Json | 2,940 | 0 | 6 | 25 |
 | Svg | 1,967 | 0 | 0 | 10 |
 | ReStructuredText | 1,386 | 0 | 455 | 8 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,469 · **Forks**: 1,131 · **Open issues**: 4,741 · **Contributors**: 404
+- **Stars**: 10,473 · **Forks**: 959 · **Open issues**: 4,742 · **Contributors**: 405
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1536 · **Open PRs**: 56 · **Closed issues**: 4469 · **Open issues**: 272 · **Commits**: 12196
+- **Releases**: 60 · **Merged PRs**: 1538 · **Open PRs**: 55 · **Closed issues**: 4471 · **Open issues**: 271 · **Commits**: 12206
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 27 | 7 | 9 | 23 | 179 |
-| last60d | 2026-10-15 | 1 | 43 | 17 | 14 | 32 | 289 |
-| 90d | 2026-09-15 | 1 | 63 | 23 | 29 | 46 | 422 |
-| last180d | 2026-06-17 | 1 | 92 | 39 | 81 | 70 | 570 |
-| 360d | 2025-12-19 | 3 | 201 | 54 | 316 | 95 | 1448 |
-| last720d | 2024-12-24 | 3 | 283 | 56 | 638 | 111 | 1522 |
+| 30d | 2026-11-15 | 1 | 27 | 6 | 10 | 21 | 193 |
+| last60d | 2026-10-16 | 1 | 44 | 16 | 15 | 32 | 303 |
+| 90d | 2026-09-16 | 1 | 64 | 23 | 28 | 46 | 436 |
+| last180d | 2026-06-18 | 1 | 91 | 39 | 81 | 70 | 584 |
+| 360d | 2025-12-20 | 3 | 203 | 53 | 316 | 95 | 1463 |
+| last720d | 2024-12-25 | 3 | 285 | 55 | 639 | 111 | 1524 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lutris lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:12:14Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:07:51Z._
