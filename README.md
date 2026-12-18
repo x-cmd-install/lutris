@@ -14,11 +14,11 @@ x install lutris
 
 ## Code insight
 
-Total: **78,655** lines of code across **466** files in the top 5 languages.
+Total: **80,766** lines of code across **472** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 69,178 | 2,738 | 13,469 | 415 |
+| Python | 71,289 | 2,802 | 13,758 | 421 |
 | Json | 2,940 | 0 | 6 | 25 |
 | Svg | 1,967 | 0 | 0 | 10 |
 | ReStructuredText | 1,386 | 0 | 455 | 8 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,477 · **Forks**: 910 · **Open issues**: 4,743 · **Contributors**: 405
+- **Stars**: 10,477 · **Forks**: 912 · **Open issues**: 4,743 · **Contributors**: 406
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1538 · **Open PRs**: 56 · **Closed issues**: 4471 · **Open issues**: 272 · **Commits**: 12207
+- **Releases**: 60 · **Merged PRs**: 1542 · **Open PRs**: 58 · **Closed issues**: 4471 · **Open issues**: 272 · **Commits**: 12217
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 27 | 7 | 10 | 21 | 195 |
-| last60d | 2026-10-18 | 1 | 43 | 14 | 15 | 32 | 305 |
-| 90d | 2026-09-18 | 1 | 64 | 24 | 28 | 47 | 438 |
-| last180d | 2026-06-20 | 1 | 90 | 39 | 81 | 69 | 586 |
-| 360d | 2025-12-22 | 3 | 202 | 54 | 313 | 96 | 1465 |
-| last720d | 2024-12-27 | 3 | 285 | 56 | 635 | 112 | 1520 |
+| 30d | 2026-11-18 | 1 | 29 | 9 | 10 | 21 | 205 |
+| last60d | 2026-10-19 | 1 | 47 | 15 | 15 | 32 | 315 |
+| 90d | 2026-09-19 | 1 | 67 | 26 | 26 | 47 | 448 |
+| last180d | 2026-06-21 | 1 | 93 | 41 | 80 | 69 | 596 |
+| 360d | 2025-12-23 | 3 | 206 | 56 | 311 | 96 | 1475 |
+| last720d | 2024-12-28 | 3 | 288 | 58 | 635 | 112 | 1529 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lutris lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:10:34Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:13:02Z._
