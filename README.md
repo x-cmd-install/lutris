@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,491 · **Forks**: 918 · **Open issues**: 4,750 · **Contributors**: 411
+- **Stars**: 10,491 · **Forks**: 916 · **Open issues**: 4,750 · **Contributors**: 411
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1559 · **Open PRs**: 60 · **Closed issues**: 4481 · **Open issues**: 269 · **Commits**: 12278
+- **Releases**: 60 · **Merged PRs**: 1559 · **Open PRs**: 63 · **Closed issues**: 4481 · **Open issues**: 269 · **Commits**: 12278
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 43 | 14 | 17 | 19 | 269 |
-| last60d | 2026-10-25 | 1 | 61 | 20 | 22 | 32 | 387 |
-| 90d | 2026-09-25 | 1 | 76 | 31 | 32 | 44 | 518 |
-| last180d | 2026-06-27 | 1 | 105 | 45 | 83 | 68 | 656 |
-| 360d | 2025-12-29 | 3 | 219 | 58 | 309 | 96 | 1556 |
-| last720d | 2025-01-03 | 3 | 304 | 59 | 636 | 110 | 1539 |
+| 30d | 2026-11-25 | 1 | 43 | 17 | 17 | 19 | 269 |
+| last60d | 2026-10-26 | 1 | 61 | 23 | 22 | 32 | 387 |
+| 90d | 2026-09-26 | 1 | 75 | 34 | 32 | 44 | 518 |
+| last180d | 2026-06-28 | 1 | 103 | 47 | 83 | 67 | 656 |
+| 360d | 2025-12-30 | 3 | 219 | 61 | 307 | 96 | 1556 |
+| last720d | 2025-01-04 | 3 | 303 | 62 | 635 | 110 | 1539 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lutris lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:09:34Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:50:02Z._
