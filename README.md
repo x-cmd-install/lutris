@@ -14,11 +14,11 @@ x install lutris
 
 ## Code insight
 
-Total: **83,998** lines of code across **488** files in the top 5 languages.
+Total: **84,216** lines of code across **489** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 74,517 | 2,933 | 14,362 | 437 |
+| Python | 74,735 | 2,938 | 14,413 | 438 |
 | Json | 2,939 | 0 | 6 | 25 |
 | Svg | 1,967 | 0 | 0 | 10 |
 | ReStructuredText | 1,386 | 0 | 455 | 8 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.5.23` (2026-11-26)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 10,492 · **Forks**: 916 · **Open issues**: 4,751 · **Contributors**: 412
+- **Stars**: 10,496 · **Forks**: 916 · **Open issues**: 4,751 · **Contributors**: 413
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1564 · **Open PRs**: 60 · **Closed issues**: 4484 · **Open issues**: 267 · **Commits**: 12292
+- **Releases**: 60 · **Merged PRs**: 1567 · **Open PRs**: 60 · **Closed issues**: 4484 · **Open issues**: 267 · **Commits**: 12299
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 48 | 15 | 18 | 19 | 290 |
-| last60d | 2026-10-27 | 1 | 65 | 21 | 22 | 31 | 408 |
-| 90d | 2026-09-27 | 1 | 80 | 32 | 33 | 44 | 539 |
-| last180d | 2026-06-29 | 1 | 107 | 42 | 85 | 66 | 677 |
-| 360d | 2025-12-31 | 3 | 224 | 58 | 308 | 95 | 1577 |
-| last720d | 2025-01-05 | 3 | 308 | 59 | 637 | 108 | 1553 |
+| 30d | 2026-11-27 | 0 | 50 | 15 | 17 | 18 | 246 |
+| last60d | 2026-10-28 | 1 | 65 | 21 | 22 | 31 | 381 |
+| 90d | 2026-09-28 | 1 | 83 | 32 | 33 | 44 | 513 |
+| last180d | 2026-06-30 | 1 | 109 | 42 | 84 | 66 | 655 |
+| 360d | 2026-01-01 | 3 | 227 | 58 | 308 | 95 | 1583 |
+| last720d | 2025-01-06 | 3 | 311 | 59 | 634 | 108 | 1560 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lutris lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:50Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:26Z._
