@@ -14,15 +14,15 @@ x install lutris
 
 ## Code insight
 
-Total: **84,216** lines of code across **489** files in the top 5 languages.
+Total: **82,288** lines of code across **481** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 74,735 | 2,938 | 14,413 | 438 |
+| Python | 74,750 | 2,939 | 14,412 | 438 |
 | Json | 2,939 | 0 | 6 | 25 |
-| Svg | 1,967 | 0 | 0 | 10 |
 | ReStructuredText | 1,386 | 0 | 455 | 8 |
 | Sh | 1,140 | 310 | 199 | 8 |
+| Yaml | 526 | 0 | 40 | 2 |
 
 ## OpenSSF Scorecard
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,496 · **Forks**: 916 · **Open issues**: 4,751 · **Contributors**: 413
+- **Stars**: 10,497 · **Forks**: 917 · **Open issues**: 4,755 · **Contributors**: 415
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1567 · **Open PRs**: 60 · **Closed issues**: 4484 · **Open issues**: 267 · **Commits**: 12299
+- **Releases**: 60 · **Merged PRs**: 1569 · **Open PRs**: 61 · **Closed issues**: 4488 · **Open issues**: 267 · **Commits**: 12304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 50 | 15 | 17 | 18 | 246 |
-| last60d | 2026-10-28 | 1 | 65 | 21 | 22 | 31 | 381 |
-| 90d | 2026-09-28 | 1 | 83 | 32 | 33 | 44 | 513 |
-| last180d | 2026-06-30 | 1 | 109 | 42 | 84 | 66 | 655 |
-| 360d | 2026-01-01 | 3 | 227 | 58 | 308 | 95 | 1583 |
-| last720d | 2025-01-06 | 3 | 311 | 59 | 634 | 108 | 1560 |
+| 30d | 2026-11-28 | 0 | 51 | 15 | 21 | 16 | 253 |
+| last60d | 2026-10-29 | 1 | 62 | 22 | 25 | 31 | 388 |
+| 90d | 2026-09-29 | 1 | 85 | 33 | 37 | 44 | 520 |
+| last180d | 2026-07-01 | 1 | 111 | 43 | 88 | 64 | 662 |
+| 360d | 2026-01-02 | 3 | 229 | 59 | 312 | 95 | 1590 |
+| last720d | 2025-01-07 | 3 | 313 | 60 | 638 | 108 | 1565 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for lutris lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:26Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:07:21Z._
