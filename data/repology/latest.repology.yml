@@ -1,46 +1,74 @@
-- repo: nix_stable_25_11
+- repo: manjaro_unstable
+  subrepo: extra
   srcname: lutris
+  binname: lutris
   visiblename: lutris
-  version: 0.5.19
-  origversion: null
-  status: outdated
-  summary: Open Source gaming platform for GNU/Linux
-  maintainers:
-    - rapiteanu.catalin@gmail.com
+  version: 0.5.23
+  origversion: 0.5.23-2
+  status: newest
+  summary: Open Gaming Platform
   licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
-  srcname: lutris-free
+    - GPL-3.0-only
+- repo: mx_21_testing
+  srcname: lutris
+  binnames:
+    - lutris
   visiblename: lutris
-  version: 0.5.19
-  origversion: null
-  status: outdated
-  summary: Open Source gaming platform for GNU/Linux
-  maintainers:
-    - rapiteanu.catalin@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
-  srcname: lutris-unwrapped
-  visiblename: lutris-unwrapped
-  version: 0.5.19
-  origversion: null
-  status: outdated
-  summary: Open Source gaming platform for GNU/Linux
-  maintainers:
-    - rapiteanu.catalin@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: slackbuilds
-  srcname: games/lutris
-  visiblename: games/lutris
-  version: 0.5.22
-  origversion: null
+  version: 0.5.20+1
+  origversion: 0.5.20~mx21+1
   status: outdated
   maintainers:
-    - antonioleal@yahoo.com
+    - mmikeinsantarosa@mxlinux.org
   categories:
     - games
+- repo: mx_23_testing
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.23+1
+  origversion: 0.5.23~mx23+1
+  status: ignored
+  maintainers:
+    - mmikeinsantarosa@mxlinux.org
+  categories:
+    - games
+- repo: mx_25_testing
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.23+1
+  origversion: 0.5.23~mx25+1
+  status: ignored
+  maintainers:
+    - mmikeinsantarosa@mxlinux.org
+  categories:
+    - games
+- repo: parrot
+  subrepo: parrot/contrib
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.19
+  origversion: 0.5.19-2
+  status: outdated
+  maintainers:
+    - pkg-games-devel@lists.alioth.debian.org
+    - hibby@debian.org
+    - sapphire@linux.org.ba
+  categories:
+    - contrib/misc
+- repo: pclinuxos
+  srcname: lutris
+  visiblename: lutris
+  version: 0.5.22
+  origversion: 0.5.22-1pclos2026
+  status: outdated
+  summary: Install and play any video game easily
+  categories:
+    - Games/Other
 - repo: aerynos
   srcname: lutris
   visiblename: lutris
@@ -132,6 +160,17 @@
     - GPL-3.0-or-later and LGPL-2.1-or-later and MIT
   categories:
     - Games/Other
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: lutris
+  binname: lutris
+  visiblename: lutris
+  version: 0.5.23
+  origversion: 0.5.23-2
+  status: newest
+  summary: Open Gaming Platform
+  licenses:
+    - GPL-3.0-only
 - repo: aosc
   srcname: app-games/lutris
   binname: lutris
@@ -187,6 +226,21 @@
   summary: Desktop client to play all your games on Linux
   licenses:
     - GPL-3
+- repo: raspbian_stable
+  subrepo: contrib
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.19
+  origversion: 0.5.19-2
+  status: outdated
+  maintainers:
+    - pkg-games-devel@lists.alioth.debian.org
+    - hibby@debian.org
+    - sapphire@linux.org.ba
+  categories:
+    - contrib/misc
 - repo: debian_11
   subrepo: bullseye/contrib
   srcname: lutris
@@ -346,20 +400,6 @@
   categories:
     - games-util
 - repo: fedora_40
-  subrepo: updates
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.19
-  origversion: 0.5.19-1.fc40
-  status: outdated
-  summary: Install and play any video game easily
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: lutris
   binnames:
@@ -373,14 +413,14 @@
     - GPLv3
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: updates
   srcname: lutris
   binnames:
     - lutris
   visiblename: lutris
   version: 0.5.19
-  origversion: 0.5.19-1.fc41
+  origversion: 0.5.19-1.fc40
   status: outdated
   summary: Install and play any video game easily
   licenses:
@@ -401,6 +441,20 @@
     - GPL-3.0-only
   categories:
     - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.19
+  origversion: 0.5.19-1.fc41
+  status: outdated
+  summary: Install and play any video game easily
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
 - repo: fedora_42
   subrepo: release
   srcname: lutris
@@ -416,20 +470,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.22
-  origversion: 0.5.22-1.fc43
-  status: outdated
-  summary: Install and play any video game easily
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: lutris
   binnames:
@@ -438,6 +478,20 @@
   version: 0.5.19
   origversion: 0.5.19-6.fc43
   status: legacy
+  summary: Install and play any video game easily
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.22
+  origversion: 0.5.22-1.fc43
+  status: outdated
   summary: Install and play any video game easily
   licenses:
     - GPL-3.0-only
@@ -472,20 +526,6 @@
   categories:
     - Unspecified
 - repo: fedora_45
-  subrepo: updates
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.23
-  origversion: 0.5.23-2.fc45
-  status: newest
-  summary: Install and play any video game easily
-  licenses:
-    - GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_45
   subrepo: release
   srcname: lutris
   binnames:
@@ -494,6 +534,20 @@
   version: 0.5.22
   origversion: 0.5.22-5.fc45
   status: legacy
+  summary: Install and play any video game easily
+  licenses:
+    - GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: lutris
+  binnames:
+    - lutris
+  visiblename: lutris
+  version: 0.5.23
+  origversion: 0.5.23-2.fc45
+  status: newest
   summary: Install and play any video game easily
   licenses:
     - GPL-3.0-only
@@ -582,18 +636,6 @@
     - ybx332@gmail.com
   categories:
     - contrib/misc
-- repo: nix_stable_25_05
-  srcname: lutris-unwrapped
-  visiblename: lutris-unwrapped
-  version: 0.5.19
-  origversion: null
-  status: outdated
-  summary: Open Source gaming platform for GNU/Linux
-  maintainers:
-    - madouura@gmail.com
-    - rapiteanu.catalin@gmail.com
-  licenses:
-    - GPL-3.0-or-later
 - repo: liguros_stable
   srcname: games-util/lutris
   visiblename: games-util/lutris
@@ -708,64 +750,6 @@
   summary: Open Gaming Platform
   licenses:
     - GPL-3.0-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lutris
-  binname: lutris
-  visiblename: lutris
-  version: 0.5.23
-  origversion: 0.5.23-2
-  status: newest
-  summary: Open Gaming Platform
-  licenses:
-    - GPL-3.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lutris
-  binname: lutris
-  visiblename: lutris
-  version: 0.5.23
-  origversion: 0.5.23-2
-  status: newest
-  summary: Open Gaming Platform
-  licenses:
-    - GPL-3.0-only
-- repo: mx_21_testing
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.20+1
-  origversion: 0.5.20~mx21+1
-  status: outdated
-  maintainers:
-    - mmikeinsantarosa@mxlinux.org
-  categories:
-    - games
-- repo: mx_23_testing
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.23+1
-  origversion: 0.5.23~mx23+1
-  status: ignored
-  maintainers:
-    - mmikeinsantarosa@mxlinux.org
-  categories:
-    - games
-- repo: mx_25_testing
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.23+1
-  origversion: 0.5.23~mx25+1
-  status: ignored
-  maintainers:
-    - mmikeinsantarosa@mxlinux.org
-  categories:
-    - games
 - repo: nix_stable_24_05
   srcname: lutris-unwrapped
   visiblename: lutris-unwrapped
@@ -809,6 +793,51 @@
   summary: Open Source gaming platform for GNU/Linux
   maintainers:
     - madouura@gmail.com
+    - rapiteanu.catalin@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_05
+  srcname: lutris-unwrapped
+  visiblename: lutris-unwrapped
+  version: 0.5.19
+  origversion: null
+  status: outdated
+  summary: Open Source gaming platform for GNU/Linux
+  maintainers:
+    - madouura@gmail.com
+    - rapiteanu.catalin@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: lutris
+  visiblename: lutris
+  version: 0.5.19
+  origversion: null
+  status: outdated
+  summary: Open Source gaming platform for GNU/Linux
+  maintainers:
+    - rapiteanu.catalin@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: lutris-free
+  visiblename: lutris
+  version: 0.5.19
+  origversion: null
+  status: outdated
+  summary: Open Source gaming platform for GNU/Linux
+  maintainers:
+    - rapiteanu.catalin@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: lutris-unwrapped
+  visiblename: lutris-unwrapped
+  version: 0.5.19
+  origversion: null
+  status: outdated
+  summary: Open Source gaming platform for GNU/Linux
+  maintainers:
     - rapiteanu.catalin@gmail.com
   licenses:
     - GPL-3.0-or-later
@@ -928,13 +957,13 @@
   categories:
     - Graphical Desktop/Applications/Games
 - repo: openmandriva_6_0
-  subrepo: main/updates
+  subrepo: main/release
   srcname: lutris
   binnames:
     - lutris
   visiblename: lutris
   version: 0.5.19
-  origversion: 0.5.19-3
+  origversion: 0.5.19-1
   status: outdated
   summary: Install and play any video game easily
   maintainers:
@@ -944,13 +973,13 @@
   categories:
     - Games/Other
 - repo: openmandriva_6_0
-  subrepo: main/release
+  subrepo: main/updates
   srcname: lutris
   binnames:
     - lutris
   visiblename: lutris
   version: 0.5.19
-  origversion: 0.5.19-1
+  origversion: 0.5.19-3
   status: outdated
   summary: Install and play any video game easily
   maintainers:
@@ -1060,8 +1089,8 @@
   srcname: lutris-git
   binname: lutris-git
   visiblename: lutris-git
-  version: 142256c8
-  origversion: 142256c8-1
+  version: 0f2268db
+  origversion: 0f2268db-1
   status: rolling
   summary: Open Gaming Platform
   maintainers:
@@ -1081,21 +1110,6 @@
   categories:
     - contrib/misc
 - repo: parrot
-  subrepo: parrot/contrib
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.19
-  origversion: 0.5.19-2
-  status: outdated
-  maintainers:
-    - pkg-games-devel@lists.alioth.debian.org
-    - hibby@debian.org
-    - sapphire@linux.org.ba
-  categories:
-    - contrib/misc
-- repo: parrot
   subrepo: parrot-updates/contrib
   srcname: lutris
   binnames:
@@ -1110,15 +1124,6 @@
     - sapphire@linux.org.ba
   categories:
     - contrib/misc
-- repo: pclinuxos
-  srcname: lutris
-  visiblename: lutris
-  version: 0.5.22
-  origversion: 0.5.22-1pclos2026
-  status: outdated
-  summary: Install and play any video game easily
-  categories:
-    - Games/Other
 - repo: pisi_main
   subrepo: main
   srcname: game/misc/lutris
@@ -1149,21 +1154,6 @@
   maintainers:
     - team+pkg-games@tracker.debian.org
     - stephanlachnit@debian.org
-  categories:
-    - contrib/misc
-- repo: raspbian_stable
-  subrepo: contrib
-  srcname: lutris
-  binnames:
-    - lutris
-  visiblename: lutris
-  version: 0.5.19
-  origversion: 0.5.19-2
-  status: outdated
-  maintainers:
-    - pkg-games-devel@lists.alioth.debian.org
-    - hibby@debian.org
-    - sapphire@linux.org.ba
   categories:
     - contrib/misc
 - repo: raspbian_testing
@@ -1215,6 +1205,16 @@
     - GPLv3+
   categories:
     - Games/Other
+- repo: slackbuilds
+  srcname: games/lutris
+  visiblename: games/lutris
+  version: 0.5.22
+  origversion: null
+  status: outdated
+  maintainers:
+    - antonioleal@yahoo.com
+  categories:
+    - games
 - repo: slitaz_i486
   srcname: lutris
   binname: lutris
